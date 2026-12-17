@@ -191,20 +191,23 @@
       z-index: 1;
       background-color: transparent;
     }
-    /* Page 1: Front Page / Cover — crisp full-opacity lotus with adaptive aspect ratio */
+    /* Page 1: use the supplied 2:3 artwork at its natural proportion.
+       This avoids the old 92svh / 3:4 mismatch that made the cover crop or
+       stretch differently between laptop and mobile screens. */
     #page-1 {
-      min-height: 92svh;
-      aspect-ratio: var(--p1-aspect, 3 / 4);
+      min-height: 0;
+      aspect-ratio: 2 / 3;
       display: flex;
       flex-direction: column;
       cursor: pointer;
+      isolation: isolate;
     }
 
     #page-1 .page-bg-layer {
       background-image: url('./front-page.png');
-      background-size: var(--p1-bg-size);
-      background-position: var(--p1-bg-pos);
-      background-repeat: var(--p1-bg-repeat);
+      background-size: 100% 100%;
+      background-position: center top;
+      background-repeat: no-repeat;
     }
 
     /* Page 2: Hosts, Blessings & Couple Details */
@@ -237,11 +240,11 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding-top: var(--p1-pad-top);
-      padding-bottom: var(--p1-pad-bottom);
-      padding-left: clamp(36px, var(--p1-pad-x), 124px);
-      padding-right: clamp(36px, var(--p1-pad-x), 124px);
+      justify-content: flex-start;
+      padding-top: 5.5%;
+      padding-bottom: 24%;
+      padding-left: clamp(30px, 8%, 76px);
+      padding-right: clamp(30px, 8%, 76px);
     }
 
     #page-2 .page-safe-content {
@@ -403,6 +406,74 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto !important; }
     }
+
+    /* Responsive invitation layout: keep the central text column clear of the lotus artwork. */
+    @media (max-width: 480px) {
+      #page-1 .page-safe-content {
+        padding-top: 4.5%;
+        padding-bottom: 25%;
+        padding-left: 7%;
+        padding-right: 7%;
+      }
+      #page-1 .couple-name {
+        font-size: clamp(42px, 12vw, 52px) !important;
+        line-height: 1.18 !important;
+        padding-top: 0.18em !important;
+        padding-bottom: 0.18em !important;
+      }
+      #page-1 .page-safe-content > div:first-child svg {
+        width: 2.25rem;
+        height: 2.6rem;
+      }
+      #page-1 .page-safe-content > div:first-child .w-9 {
+        width: 1.8rem;
+        height: 1.8rem;
+        margin-bottom: 0.25rem;
+      }
+      #page-1 .page-safe-content > div:nth-child(2) {
+        margin-top: 0.65rem;
+      }
+      #page-1 .page-safe-content > div:nth-child(2) > p:first-child {
+        font-size: 9px;
+        letter-spacing: 0.24em;
+        margin-bottom: 0.35rem;
+      }
+      #page-1 .page-safe-content > div:nth-child(2) .inline-flex {
+        margin-top: 0.55rem;
+        padding: 0.2rem 0.8rem;
+      }
+      #page-1 #open-invite-btn {
+        margin-top: 0.45rem;
+        font-size: 0.9rem;
+      }
+      #page-2 .page-safe-content,
+      #page-3 .page-safe-content {
+        padding-left: clamp(34px, 11%, 58px);
+        padding-right: clamp(34px, 11%, 58px);
+        padding-top: 2rem;
+        padding-bottom: 2.5rem;
+      }
+      #page-2 .couple-name,
+      #page-3 .couple-name {
+        font-size: clamp(2.65rem, 12vw, 3.5rem) !important;
+      }
+      .groom-address-line {
+        white-space: normal;
+        line-height: 1.45;
+      }
+      .reveal-section {
+        transform: translateY(14px);
+      }
+    }
+
+    @media (min-width: 481px) and (max-width: 700px) {
+      #page-2 .page-safe-content,
+      #page-3 .page-safe-content {
+        padding-left: 12%;
+        padding-right: 12%;
+      }
+    }
+
   </style>
 </head>
 <body class="antialiased selection:bg-amber-200/70 selection:text-amber-950 invitation-locked">
