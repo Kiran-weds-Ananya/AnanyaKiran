@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <link rel="preload" as="image" href="./front-page.webp" fetchpriority="high" />
   <title>Ananya &amp; Kiran — Wedding Invitation | 11 Feb 2027</title>
 
   <!-- Ananya Weds Kiran WhatsApp Preview -->
@@ -10,7 +11,7 @@
   <meta property="og:title" content="Ananya Weds Kiran">
   <meta property="og:description" content="With immense joy, we invite you to celebrate the wedding of Ananya and Kiran on 11 February 2027. Tap to open your invitation.">
   <meta property="og:url" content="https://kiran-weds-ananya.github.io/AnanyaKiran/">
-  <meta property="og:image" content="https://kiran-weds-ananya.github.io/AnanyaKiran/share-preview.jpg">
+  <meta property="og:image" content="https://kiran-weds-ananya.github.io/AnanyaKiran/share-preview.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Ananya Weds Kiran Wedding Invitation">
@@ -195,8 +196,11 @@
        This avoids the old 92svh / 3:4 mismatch that made the cover crop or
        stretch differently between laptop and mobile screens. */
     #page-1 {
-      min-height: 0;
-      aspect-ratio: 2 / 3;
+      height: 100vh;
+      height: 100svh;
+      min-height: 100vh;
+      min-height: 100svh;
+      aspect-ratio: auto;
       display: flex;
       flex-direction: column;
       cursor: pointer;
@@ -204,15 +208,15 @@
     }
 
     #page-1 .page-bg-layer {
-      background-image: url('./front-page.png');
-      background-size: 100% 100%;
-      background-position: center top;
+      background-image: url('./front-page.webp');
+      background-size: cover;
+      background-position: center center;
       background-repeat: no-repeat;
     }
 
     /* Page 2: Hosts, Blessings & Couple Details */
     #page-2 .page-bg-layer {
-      background-image: url('./second-page.png');
+      background-image: url('./second-page.webp');
       background-size: var(--p2-bg-size);
       background-position: var(--p2-bg-pos);
       background-repeat: var(--p2-bg-repeat);
@@ -220,7 +224,7 @@
 
     /* Page 3: Date, Muhurtham, Venue, Maps, Calendar, Closing & Countdown */
     #page-3 .page-bg-layer {
-      background-image: url('./third-page.png');
+      background-image: url('./third-page.webp');
       background-size: var(--p3-bg-size);
       background-position: var(--p3-bg-pos);
       background-repeat: var(--p3-bg-repeat);
@@ -387,6 +391,14 @@
       overscroll-behavior: none;
     }
 
+    /* Before the cover is tapped, show only the cover on every screen size. */
+    html.invitation-locked #page-2,
+    html.invitation-locked #page-3,
+    body.invitation-locked #page-2,
+    body.invitation-locked #page-3 {
+      display: none !important;
+    }
+
     body.invitation-locked {
       position: fixed !important;
       inset: 0 !important;
@@ -482,7 +494,7 @@
   <canvas id="leaves-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-30"></canvas>
 
   <!-- Background wedding song: keep music2.mp3 in the same repository folder as index.html. -->
-  <audio id="bg-music" loop preload="auto">
+  <audio id="bg-music" loop preload="none">
     <source src="./music2.mp3?v=3" type="audio/mpeg" />
   </audio>
 
@@ -563,14 +575,14 @@
         </button>
       </div>
       <p class="font-sans-clean text-[11px] text-[#7a5415] leading-relaxed mb-4">
-        Load each page's realistic lotus photo below to preview live. When hosting on GitHub/web, simply place <code>front-page.png</code>, <code>second-page.png</code>, and <code>third-page.png</code> (or <code>.jpg</code>) in the same folder as <code>index.html</code>.
+        Load each page's realistic lotus photo below to preview live. When hosting on GitHub/web, simply place <code>front-page.webp</code>, <code>second-page.webp</code>, and <code>third-page.webp</code> (or <code>.jpg</code>) in the same folder as <code>index.html</code>.
       </p>
 
       <div class="space-y-4">
         <!-- PAGE 1 UPLOAD CARD -->
         <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">1. Front Page (<code>front-page.png</code>)</span>
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">1. Front Page (<code>front-page.webp</code>)</span>
             <div class="flex items-center gap-1.5">
               <span id="status-p1" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
               <button id="clear-p1" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
@@ -616,7 +628,7 @@
         <!-- PAGE 2 UPLOAD CARD -->
         <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">2. Second Page (<code>second-page.png</code>)</span>
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">2. Second Page (<code>second-page.webp</code>)</span>
             <div class="flex items-center gap-1.5">
               <span id="status-p2" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
               <button id="clear-p2" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
@@ -646,7 +658,7 @@
         <!-- PAGE 3 UPLOAD CARD -->
         <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">3. Third Page (<code>third-page.png</code>)</span>
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">3. Third Page (<code>third-page.webp</code>)</span>
             <div class="flex items-center gap-1.5">
               <span id="status-p3" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
               <button id="clear-p3" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
@@ -704,7 +716,7 @@
       </div>
       <div class="px-5 py-2.5 bg-[#f7efe3] border-b border-[#b48228]/25 font-sans-clean text-[11px] text-[#5c3d1e]">
         <span class="font-semibold text-[#432e10]">Repository Files Checklist:</span>
-        <code>index.html</code>, <code>front-page.png</code>, <code>second-page.png</code>, <code>third-page.png</code>, <code>music2.mp3</code>
+        <code>index.html</code>, <code>front-page.webp</code>, <code>second-page.webp</code>, <code>third-page.webp</code>, <code>music2.mp3</code>
       </div>
       <div class="p-4 overflow-auto flex-1 bg-[#231710] text-[#f5ece2]">
         <pre id="code-viewer-pre" class="text-xs font-mono leading-relaxed whitespace-pre-wrap break-all select-all"></pre>
@@ -718,7 +730,7 @@
   <main class="invitation-sheet sm:my-6 sm:rounded-2xl">
 
     <!-- ====================================================================
-         PAGE 1: FRONT PAGE / COVER (./front-page.png) — NO BOTTOM FADE
+         PAGE 1: FRONT PAGE / COVER (./front-page.webp) — NO BOTTOM FADE
          ==================================================================== -->
     <section id="page-1" class="invite-page" aria-label="Wedding Invitation Front Page">
       <div id="bg-layer-1" class="page-bg-layer" aria-hidden="true"></div>
@@ -795,7 +807,7 @@
     </section>
 
     <!-- ====================================================================
-         PAGE 2: HOSTS, BLESSINGS & COUPLE DETAILS (./second-page.png)
+         PAGE 2: HOSTS, BLESSINGS & COUPLE DETAILS (./second-page.webp)
          ==================================================================== -->
     <section id="page-2" class="invite-page" aria-label="Hosts, Blessings and Couple Details">
       <div id="bg-layer-2" class="page-bg-layer" aria-hidden="true"></div>
@@ -876,7 +888,7 @@
 
     <!-- ====================================================================
          PAGE 3: DATE, MUHURTHAM, VENUE, MAPS, CALENDAR, CLOSING & COUNTDOWN
-         (./third-page.png)
+         (./third-page.webp)
          ==================================================================== -->
     <section id="page-3" class="invite-page" aria-label="Date, Venue, Closing and Countdown">
       <div id="bg-layer-3" class="page-bg-layer" aria-hidden="true"></div>
@@ -1044,22 +1056,22 @@
         page1: {
           pageId: 'page-1',
           layerId: 'bg-layer-1',
-          candidates: ['./front-page.png', './front-page.jpg', './front-page.jpeg', './front-page.webp']
+          candidates: ['./front-page.webp']
         },
         page2: {
           pageId: 'page-2',
           layerId: 'bg-layer-2',
-          candidates: ['./second-page.png', './second-page.jpg', './second-page.jpeg', './second-page.webp']
+          candidates: ['./second-page.webp']
         },
         page3: {
           pageId: 'page-3',
           layerId: 'bg-layer-3',
-          candidates: ['./third-page.png', './third-page.jpg', './third-page.jpeg', './third-page.webp']
+          candidates: ['./third-page.webp']
         }
       };
 
       /* ----------------------------------------------------------------------
-         AUTOMATIC REPO IMAGE LOADER WITH .PNG -> .JPG -> .JPEG -> .WEBP FALLBACK
+         DIRECT WEBP REPOSITORY IMAGE LOADER
          ---------------------------------------------------------------------- */
       const repoLoadState = { loadedCount: 0, checkedPages: 0 };
 
@@ -1782,13 +1794,13 @@
 
         if (embedImages) {
           if (pageState[1].dataUrl) {
-            htmlStr = htmlStr.replace("url('./front-page.png')", `url("${pageState[1].dataUrl}")`);
+            htmlStr = htmlStr.replace("url('./front-page.webp')", `url("${pageState[1].dataUrl}")`);
           }
           if (pageState[2].dataUrl) {
-            htmlStr = htmlStr.replace("url('./second-page.png')", `url("${pageState[2].dataUrl}")`);
+            htmlStr = htmlStr.replace("url('./second-page.webp')", `url("${pageState[2].dataUrl}")`);
           }
           if (pageState[3].dataUrl) {
-            htmlStr = htmlStr.replace("url('./third-page.png')", `url("${pageState[3].dataUrl}")`);
+            htmlStr = htmlStr.replace("url('./third-page.webp')", `url("${pageState[3].dataUrl}")`);
           }
         }
         return htmlStr;
