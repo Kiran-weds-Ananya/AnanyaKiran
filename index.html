@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth invitation-locked">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Kiran &amp; Ananya — Wedding Invitation | 11 Feb 2027</title>
+
+  <!-- Kiran Weds Ananya WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kiran Weds Ananya">
+  <meta property="og:description" content="With immense joy, we invite you to celebrate the wedding of Kiran and Ananya on 11 February 2027. Tap to open your invitation.">
+  <meta property="og:url" content="https://kiran-weds-ananya.github.io/KiranAnanya/">
+  <meta property="og:image" content="https://kiran-weds-ananya.github.io/KiranAnanya/share-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kiran Weds Ananya Wedding Invitation">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts for Luxury Editorial & Calligraphy Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* ==========================================================================
+       3-PAGE REALISTIC LOTUS LAYOUT THEME — WARM CREAM PARCHMENT & GOLD FOIL
+       ========================================================================== */
+    :root {
+      --parchment-cream: #f6efe4;
+      --gold-foil: #b48228;
+      --gold-deep: #7a5415;
+      --gold-warm: #9e6b24;
+      --ink-brown: #432e10;
+      --ink-soft: #5c3d1e;
+      --rose-muted: #b97a6e;
+      --card-translucent: rgba(251, 245, 234, 0.78);
+      --border-gold: rgba(180, 130, 40, 0.40);
+
+      /* Per-page symmetrical left/right safe margins (keeps all content clear of edge lotuses) */
+      --p1-pad-x: 16%;
+      --p1-pad-top: 7%;
+      --p1-pad-bottom: 22%;
+      --p2-pad-x: 18%;
+      --p3-pad-x: 18%;
+
+      /* Per-page background fit & repeat defaults */
+      --p1-bg-size: 100% auto;
+      --p1-bg-pos: center top;
+      --p1-bg-repeat: no-repeat;
+
+      --p2-bg-size: 100% auto;
+      --p2-bg-pos: center top;
+      --p2-bg-repeat: repeat-y;
+
+      --p3-bg-size: 100% auto;
+      --p3-bg-pos: center top;
+      --p3-bg-repeat: repeat-y;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: text;
+      user-select: text;
+    }
+
+    /* Allow guests to select and copy invitation wording on phones and computers. */
+    body, main, main * {
+      -webkit-user-select: text !important;
+      user-select: text !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--parchment-cream);
+      background-image: linear-gradient(170deg, #faf5ec 0%, #f5efe6 55%, #ede3d3 100%);
+      color: var(--ink-brown);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      overflow-x: hidden;
+    }
+
+    /* Typography Helpers */
+    .font-calligraphy {
+      font-family: 'Great Vibes', 'Alex Brush', cursive;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-sans-clean {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Keep the Sanskrit invocation flowing as one elegant, connected phrase. */
+    .ganesha-invocation {
+      font-family: 'Noto Serif Devanagari', serif;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0;
+      line-height: 1.35;
+      white-space: nowrap;
+      text-transform: none;
+    }
+
+    @media (min-width: 640px) {
+      .ganesha-invocation {
+        font-size: 16px;
+      }
+    }
+
+    /* One balanced calligraphy font for both Kiran and Ananya. */
+    .couple-name {
+      font-family: 'Alex Brush', 'Great Vibes', cursive;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    /* Metallic Gold Foil Text Effect */
+    .gold-foil-text {
+      background: linear-gradient(
+        135deg,
+        #6e4712 0%,
+        #b48228 28%,
+        #dfba57 50%,
+        #96631a 75%,
+        #5e3b0d 100%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 1px 1px rgba(255, 252, 245, 0.35);
+    }
+
+    /* ==========================================================================
+       CENTERED 3-PAGE INVITATION SHEET
+       ========================================================================== */
+    .invitation-sheet {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      background-color: var(--parchment-cream);
+      box-shadow:
+        0 20px 58px rgba(67, 46, 16, 0.14),
+        0 2px 10px rgba(67, 46, 16, 0.06);
+      overflow: hidden;
+    }
+
+    /* Shared Page Container */
+    .invite-page {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background-color: var(--parchment-cream);
+    }
+
+    /* Dedicated Background Photo Layer per Page (Zero Distortion) */
+    .page-bg-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background-color: transparent;
+    }
+    /* Page 1: Front Page / Cover — crisp full-opacity lotus with adaptive aspect ratio */
+    #page-1 {
+      min-height: 92svh;
+      aspect-ratio: var(--p1-aspect, 3 / 4);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    #page-1 .page-bg-layer {
+      background-image: url('./front-page.png');
+      background-size: var(--p1-bg-size);
+      background-position: var(--p1-bg-pos);
+      background-repeat: var(--p1-bg-repeat);
+    }
+
+    /* Page 2: Hosts, Blessings & Couple Details */
+    #page-2 .page-bg-layer {
+      background-image: url('./second-page.png');
+      background-size: var(--p2-bg-size);
+      background-position: var(--p2-bg-pos);
+      background-repeat: var(--p2-bg-repeat);
+    }
+
+    /* Page 3: Date, Muhurtham, Venue, Maps, Calendar, Closing & Countdown */
+    #page-3 .page-bg-layer {
+      background-image: url('./third-page.png');
+      background-size: var(--p3-bg-size);
+      background-position: var(--p3-bg-pos);
+      background-repeat: var(--p3-bg-repeat);
+    }
+
+    /* Strictly Centered Safe Content Column (Never Overlaps Edge Lotuses) */
+    .page-safe-content {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    #page-1 .page-safe-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: var(--p1-pad-top);
+      padding-bottom: var(--p1-pad-bottom);
+      padding-left: clamp(36px, var(--p1-pad-x), 124px);
+      padding-right: clamp(36px, var(--p1-pad-x), 124px);
+    }
+
+    #page-2 .page-safe-content {
+      padding-top: 2.75rem;
+      padding-bottom: 2.75rem;
+      padding-left: clamp(44px, var(--p2-pad-x), 132px);
+      padding-right: clamp(44px, var(--p2-pad-x), 132px);
+    }
+
+    #page-3 .page-safe-content {
+      padding-top: 2.25rem;
+      padding-bottom: 4.5rem;
+      padding-left: clamp(44px, var(--p3-pad-x), 132px);
+      padding-right: clamp(44px, var(--p3-pad-x), 132px);
+    }
+
+    /* Sleek, low-profile antique-gold pill for the Front Page CTA so it never blocks the lotus */
+    .btn-cover-slim {
+      background: linear-gradient(135deg, rgba(135, 89, 22, 0.88) 0%, rgba(193, 142, 50, 0.90) 50%, rgba(131, 86, 20, 0.88) 100%);
+      color: #fffdf8;
+      border: 1px solid rgba(255, 246, 226, 0.48);
+      box-shadow: 0 5px 14px rgba(107, 76, 20, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-cover-slim:hover {
+      transform: translateY(-1.5px);
+      box-shadow: 0 8px 18px rgba(107, 76, 20, 0.30);
+      filter: brightness(1.06);
+    }
+
+    .btn-cover-slim:active {
+      transform: translateY(0);
+    }
+
+    /* Minimal Delicate Rose-Gold Hairline Divider */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 185px;
+      margin: 0 auto;
+      padding: 4px 0;
+    }
+
+    .section-divider .hairline-l {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(185, 122, 110, 0.78) 100%);
+    }
+
+    .section-divider .hairline-r {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(270deg, transparent 0%, rgba(185, 122, 110, 0.78) 100%);
+    }
+
+    .section-divider .divider-star {
+      margin: 0 10px;
+      font-size: 11px;
+      line-height: 1;
+      color: var(--rose-muted);
+      opacity: 0.92;
+    }
+
+    /* Soft Translucent Warm-Cream Glass Highlight Cards */
+    .parchment-glass-card {
+      background: var(--card-translucent);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+    }
+
+    /* Gold Foil Action Button */
+    .btn-gold {
+      background: linear-gradient(135deg, #875916 0%, #c18e32 50%, #835614 100%);
+      color: #fffdf8;
+      box-shadow: 0 8px 20px rgba(107, 76, 20, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(107, 76, 20, 0.34);
+      filter: brightness(1.05);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    /* Soft Pulse Ring on Audio & CTA */
+    @keyframes softPulse {
+      0% { box-shadow: 0 0 0 0 rgba(180, 130, 40, 0.42); }
+      70% { box-shadow: 0 0 0 12px rgba(180, 130, 40, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(180, 130, 40, 0); }
+    }
+
+    .music-pulse {
+      animation: softPulse 2.4s infinite;
+    }
+
+    /* Scroll Down Bounce Indicator */
+    @keyframes gentleBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+
+    .scroll-arrow {
+      animation: gentleBounce 2s infinite ease-in-out;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Toast Notification */
+    #toast-msg {
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    /* Lock the cover in place until the visitor taps it */
+    html.invitation-locked {
+      height: 100%;
+      overflow: hidden !important;
+      overscroll-behavior: none;
+    }
+
+    body.invitation-locked {
+      position: fixed !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      overflow: hidden !important;
+      overscroll-behavior: none;
+      touch-action: none !important;
+    }
+
+    /* Keep Studio modals scrollable & tappable on mobile even while cover is locked */
+    [data-studio-only="true"],
+    [data-studio-only="true"] * {
+      touch-action: auto !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200/70 selection:text-amber-950 invitation-locked">
+
+  <!-- Full-Screen Transparent Canvas for Falling Blush-Pink Lotus Petals & Golden Sparkles -->
+  <canvas id="petals-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-30"></canvas>
+
+  <!-- Background wedding song: keep music2.mp3 in the same repository folder as index.html. -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="./music2.mp3?v=3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Minimal Discreet Floating Sound Toggle Button (Top-Right Corner Only) -->
+  <button
+    id="sound-toggle"
+    type="button"
+    hidden
+    aria-label="Toggle romantic background music"
+    title="Toggle Romantic Music"
+    class="fixed top-4 right-4 z-50 w-11 h-11 rounded-full flex items-center justify-center bg-[#fbf5ea]/92 backdrop-blur-md border border-[#b48228]/55 text-[#7a5415] shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95 cursor-pointer"
+  >
+    <svg id="icon-sound-on" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"></path>
+      <circle cx="6" cy="18" r="3"></circle>
+      <circle cx="18" cy="16" r="3"></circle>
+    </svg>
+    <svg id="icon-sound-off" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- Subtle Toast Notification -->
+  <div id="toast-msg" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 opacity-0 pointer-events-none translate-y-3 bg-[#432e10]/95 text-[#fbf5ea] px-5 py-2.5 rounded-full text-sm font-sans-clean tracking-wide shadow-xl border border-[#b48228]/45">
+    Opening Google Calendar...
+  </div>
+
+  <!-- ========================================================================
+       3-PAGE LAYOUT STUDIO (PREVIEW HELPER + CLEAN CODE EXPORTER)
+       Auto-hides for real guests when repo images exist, and is 100% stripped on export
+       ======================================================================== -->
+  <div id="studio-toolbar" data-studio-only="true" class="fixed bottom-4 right-4 z-[60] flex items-center gap-1 p-1 rounded-full bg-[#432e10]/92 border border-[#c89a6a]/55 shadow-xl backdrop-blur-md">
+    <button
+      id="open-layouts-modal-btn"
+      type="button"
+      class="px-3 py-1.5 rounded-full hover:bg-white/10 text-[#fbf5ea] font-sans-clean text-[11px] tracking-wider uppercase flex items-center gap-1.5 transition-colors cursor-pointer"
+    >
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+        <polyline points="21 15 16 10 5 21"></polyline>
+      </svg>
+      <span>3 Page Layouts</span>
+    </button>
+    <span class="w-[1px] h-4 bg-[#c89a6a]/35"></span>
+    <button
+      id="toggle-scroll-lock-btn"
+      type="button"
+      class="px-3 py-1.5 rounded-full hover:bg-white/10 text-[#fbf5ea] font-sans-clean text-[11px] tracking-wider uppercase transition-colors cursor-pointer"
+    >
+      Unlock Scroll
+    </button>
+    <span class="w-[1px] h-4 bg-[#c89a6a]/35"></span>
+    <button
+      id="open-code-modal-btn"
+      type="button"
+      class="px-3 py-1.5 rounded-full hover:bg-white/10 text-[#fbf5ea] font-sans-clean text-[11px] tracking-wider uppercase flex items-center gap-1.5 transition-colors cursor-pointer"
+    >
+      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+      <span>View &amp; Export HTML</span>
+    </button>
+  </div>
+
+  <!-- 3-Page Layouts Upload & Adjustment Modal -->
+  <div id="layouts-modal" data-studio-only="true" class="fixed inset-0 z-[70] hidden items-center justify-center bg-[#2b1a0e]/70 backdrop-blur-sm p-3 sm:p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-[#fbf5ea] border border-[#b48228]/55 shadow-2xl p-4 sm:p-5 text-left max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="font-sans-clean text-xs font-semibold uppercase tracking-widest text-[#432e10]">
+          3-Page Layout Studio
+        </h3>
+        <button id="close-layouts-modal-btn" type="button" aria-label="Close layout studio" class="w-7 h-7 rounded-full text-[#7a5415] hover:bg-[#efe3d3] flex items-center justify-center text-xs cursor-pointer">
+          ✕
+        </button>
+      </div>
+      <p class="font-sans-clean text-[11px] text-[#7a5415] leading-relaxed mb-4">
+        Load each page's realistic lotus photo below to preview live. When hosting on GitHub/web, simply place <code>front-page.png</code>, <code>second-page.png</code>, and <code>third-page.png</code> (or <code>.jpg</code>) in the same folder as <code>index.html</code>.
+      </p>
+
+      <div class="space-y-4">
+        <!-- PAGE 1 UPLOAD CARD -->
+        <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">1. Front Page (<code>front-page.png</code>)</span>
+            <div class="flex items-center gap-1.5">
+              <span id="status-p1" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
+              <button id="clear-p1" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <img id="thumb-p1" alt="Page 1 preview" class="hidden w-11 h-14 object-cover rounded-lg border border-[#b48228]/45 shrink-0 bg-white" />
+            <input id="input-p1" type="file" accept="image/*" class="block w-full text-[11px] text-[#7a5415] file:mr-2.5 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-[11px] file:font-medium file:bg-[#e7d6c0] file:text-[#432e10] hover:file:bg-[#ddc7ab] cursor-pointer" />
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex items-center gap-1.5">
+              <button data-fit-page="1" data-fit-mode="full-width" type="button" class="fit-btn-p1 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#432e10] text-[#fbf5ea] cursor-pointer">Full Width</button>
+              <button data-fit-page="1" data-fit-mode="exact" type="button" class="fit-btn-p1 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Exact Fit</button>
+              <button data-fit-page="1" data-fit-mode="cover" type="button" class="fit-btn-p1 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Fill Cover</button>
+            </div>
+            <button data-jump-page="page-1" type="button" class="jump-page-btn font-sans-clean text-[10px] font-medium text-[#7a5415] underline hover:text-[#432e10] cursor-pointer">Jump to Page 1</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <div class="flex justify-between font-sans-clean text-[10px] text-[#7a5415] mb-1">
+                <span>Content Lift (Top)</span>
+                <span id="lift-val-p1" class="font-semibold text-[#432e10]">7%</span>
+              </div>
+              <input id="lift-slider-p1" type="range" min="2" max="18" step="1" value="7" class="w-full accent-[#b48228] cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between font-sans-clean text-[10px] text-[#7a5415] mb-1">
+                <span>Bottom Lotus Space</span>
+                <span id="bottom-val-p1" class="font-semibold text-[#432e10]">22%</span>
+              </div>
+              <input id="bottom-slider-p1" type="range" min="12" max="35" step="1" value="22" class="w-full accent-[#b48228] cursor-pointer" />
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between font-sans-clean text-[10px] text-[#7a5415] mb-1">
+              <span>Safe Side Margin</span>
+              <span id="margin-val-p1" class="font-semibold text-[#432e10]">16%</span>
+            </div>
+            <input id="margin-slider-p1" type="range" min="10" max="28" step="1" value="16" class="w-full accent-[#b48228] cursor-pointer" />
+          </div>
+        </div>
+
+        <!-- PAGE 2 UPLOAD CARD -->
+        <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">2. Second Page (<code>second-page.png</code>)</span>
+            <div class="flex items-center gap-1.5">
+              <span id="status-p2" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
+              <button id="clear-p2" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <img id="thumb-p2" alt="Page 2 preview" class="hidden w-11 h-14 object-cover rounded-lg border border-[#b48228]/45 shrink-0 bg-white" />
+            <input id="input-p2" type="file" accept="image/*" class="block w-full text-[11px] text-[#7a5415] file:mr-2.5 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-[11px] file:font-medium file:bg-[#e7d6c0] file:text-[#432e10] hover:file:bg-[#ddc7ab] cursor-pointer" />
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex items-center gap-1.5">
+              <button data-fit-page="2" data-fit-mode="tile" type="button" class="fit-btn-p2 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#432e10] text-[#fbf5ea] cursor-pointer">Tile Vertically</button>
+              <button data-fit-page="2" data-fit-mode="full-width" type="button" class="fit-btn-p2 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Full Width</button>
+              <button data-fit-page="2" data-fit-mode="cover" type="button" class="fit-btn-p2 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Fill Cover</button>
+            </div>
+            <button data-jump-page="page-2" type="button" class="jump-page-btn font-sans-clean text-[10px] font-medium text-[#7a5415] underline hover:text-[#432e10] cursor-pointer">Jump to Page 2</button>
+          </div>
+          <div>
+            <div class="flex justify-between font-sans-clean text-[10px] text-[#7a5415] mb-1">
+              <span>Safe Side Margin</span>
+              <span id="margin-val-p2" class="font-semibold text-[#432e10]">18%</span>
+            </div>
+            <input id="margin-slider-p2" type="range" min="10" max="28" step="1" value="18" class="w-full accent-[#b48228] cursor-pointer" />
+          </div>
+        </div>
+
+        <!-- PAGE 3 UPLOAD CARD -->
+        <div class="rounded-xl border border-[#b48228]/40 bg-[#f5ece0]/80 p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-sans-clean text-[11px] font-semibold text-[#432e10]">3. Third Page (<code>third-page.png</code>)</span>
+            <div class="flex items-center gap-1.5">
+              <span id="status-p3" class="font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]">Not loaded</span>
+              <button id="clear-p3" type="button" class="hidden font-sans-clean text-[10px] px-2 py-0.5 rounded-full border border-[#b48228]/50 text-[#7a5415] hover:bg-[#e5d5bf] cursor-pointer">Clear</button>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <img id="thumb-p3" alt="Page 3 preview" class="hidden w-11 h-14 object-cover rounded-lg border border-[#b48228]/45 shrink-0 bg-white" />
+            <input id="input-p3" type="file" accept="image/*" class="block w-full text-[11px] text-[#7a5415] file:mr-2.5 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-[11px] file:font-medium file:bg-[#e7d6c0] file:text-[#432e10] hover:file:bg-[#ddc7ab] cursor-pointer" />
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex items-center gap-1.5">
+              <button data-fit-page="3" data-fit-mode="tile" type="button" class="fit-btn-p3 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#432e10] text-[#fbf5ea] cursor-pointer">Tile Vertically</button>
+              <button data-fit-page="3" data-fit-mode="full-width" type="button" class="fit-btn-p3 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Full Width</button>
+              <button data-fit-page="3" data-fit-mode="cover" type="button" class="fit-btn-p3 py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer">Fill Cover</button>
+            </div>
+            <button data-jump-page="page-3" type="button" class="jump-page-btn font-sans-clean text-[10px] font-medium text-[#7a5415] underline hover:text-[#432e10] cursor-pointer">Jump to Page 3</button>
+          </div>
+          <div>
+            <div class="flex justify-between font-sans-clean text-[10px] text-[#7a5415] mb-1">
+              <span>Safe Side Margin</span>
+              <span id="margin-val-p3" class="font-semibold text-[#432e10]">18%</span>
+            </div>
+            <input id="margin-slider-p3" type="range" min="10" max="28" step="1" value="18" class="w-full accent-[#b48228] cursor-pointer" />
+          </div>
+        </div>
+
+        <button id="done-layouts-btn" type="button" class="w-full py-2.5 px-4 rounded-full btn-gold font-sans-clean text-[11px] uppercase tracking-wider font-medium cursor-pointer">
+          Done &amp; View Invitation
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- View & Export Clean Guest-Ready HTML Modal -->
+  <div id="code-modal" data-studio-only="true" class="fixed inset-0 z-[70] hidden items-center justify-center bg-[#2b1a0e]/75 backdrop-blur-sm p-3 sm:p-4">
+    <div class="w-full max-w-3xl max-h-[88vh] bg-[#fbf5ea] border border-[#b48228]/60 rounded-2xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 px-5 py-3.5 border-b border-[#b48228]/35 bg-[#f2e6d5]">
+        <h3 class="font-sans-clean text-xs font-semibold uppercase tracking-widest text-[#432e10]">
+          Clean Guest-Ready index.html (3-Page Repo Setup)
+        </h3>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="copy-code-btn" type="button" class="px-3.5 py-1.5 rounded-full btn-gold font-sans-clean text-[11px] uppercase tracking-wider font-medium cursor-pointer">
+            Copy Clean index.html
+          </button>
+          <button id="download-github-btn" type="button" class="px-3.5 py-1.5 rounded-full border border-[#b48228]/60 bg-[#fbf5ea] hover:bg-[#efe1d1] text-[#432e10] font-sans-clean text-[11px] uppercase tracking-wider font-medium cursor-pointer transition-colors">
+            Download index.html
+          </button>
+          <button id="download-standalone-btn" type="button" class="px-3.5 py-1.5 rounded-full border border-[#9e6b24]/60 bg-[#f6e8d2] hover:bg-[#edd9bc] text-[#432e10] font-sans-clean text-[11px] uppercase tracking-wider font-medium cursor-pointer transition-colors">
+            Download Single-File Preview HTML
+          </button>
+          <button id="close-code-modal-btn" type="button" aria-label="Close code viewer" class="w-8 h-8 rounded-full border border-[#b48228]/60 text-[#432e10] hover:bg-[#ead8c8] flex items-center justify-center cursor-pointer">
+            ✕
+          </button>
+        </div>
+      </div>
+      <div class="px-5 py-2.5 bg-[#f7efe3] border-b border-[#b48228]/25 font-sans-clean text-[11px] text-[#5c3d1e]">
+        <span class="font-semibold text-[#432e10]">Repository Files Checklist:</span>
+        <code>index.html</code>, <code>front-page.png</code>, <code>second-page.png</code>, <code>third-page.png</code>, <code>music2.mp3</code>
+      </div>
+      <div class="p-4 overflow-auto flex-1 bg-[#231710] text-[#f5ece2]">
+        <pre id="code-viewer-pre" class="text-xs font-mono leading-relaxed whitespace-pre-wrap break-all select-all"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MAIN 3-PAGE SEAMLESSLY FLOWING CENTERED WEDDING INVITATION
+       ======================================================================== -->
+  <main class="invitation-sheet sm:my-6 sm:rounded-2xl">
+
+    <!-- ====================================================================
+         PAGE 1: FRONT PAGE / COVER (./front-page.png) — NO BOTTOM FADE
+         ==================================================================== -->
+    <section id="page-1" class="invite-page" aria-label="Wedding Invitation Front Page">
+      <div id="bg-layer-1" class="page-bg-layer" aria-hidden="true"></div>
+
+      <div id="cover-section" class="page-safe-content">
+        <!-- Top Auspicious Hindu Invocations: Compact Om & Minimalist Gold-Foil Ganesha -->
+        <div class="flex flex-col items-center">
+          <div class="w-9 h-9 rounded-full border border-[#b48228]/55 bg-[#fbf5ea]/85 flex items-center justify-center shadow-xs mb-2">
+            <span class="text-lg text-[#7a5415] font-semibold leading-none select-none">ॐ</span>
+          </div>
+
+          <!-- Minimalist Gold Foil Line-Art Ganesha SVG -->
+          <svg class="w-11 h-12 sm:w-12 sm:h-14 text-[#7a5415] drop-shadow-xs" viewBox="0 0 100 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M42 20 L50 8 L58 20 Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M37 25 Q50 18 63 25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M50 28 V35" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M36 36 C36 26, 64 26, 64 36 C64 46, 53 48, 52 58 C51 68, 60 73, 66 67 C69 64, 67 59, 63 61" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M34 35 C22 33, 18 46, 26 54 C31 58, 36 54, 37 49" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M66 35 C78 33, 82 46, 74 54 C69 58, 64 54, 63 49" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M33 65 C24 74, 26 90, 42 94 C58 98, 76 90, 72 76" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M26 102 Q50 96 74 102" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M34 107 Q50 103 66 107" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+
+          <p class="ganesha-invocation mt-1.5 text-[#7a5415]">
+            ॥ श्री गणेशाय नमः ॥
+          </p>
+        </div>
+
+        <!-- Upper-Center Cover Title, Couple Names & Date Pill -->
+        <div class="mt-4 sm:mt-5 w-full">
+          <p class="font-sans-clean text-[11px] sm:text-xs uppercase tracking-[0.34em] text-[#7a5415] font-medium mb-2.5">
+            Wedding Invitation
+          </p>
+
+          <h1 class="couple-name gold-foil-text text-[54px] sm:text-[66px] md:text-[80px] leading-[1.03] py-0.5">
+            Kiran
+          </h1>
+
+          <div class="flex items-center justify-center gap-3 my-0.5">
+            <span class="h-[1px] w-10 sm:w-14 bg-gradient-to-r from-transparent to-[#b48228]"></span>
+            <span class="font-calligraphy text-2xl sm:text-3xl text-[#9e6b24]">&amp;</span>
+            <span class="h-[1px] w-10 sm:w-14 bg-gradient-to-l from-transparent to-[#b48228]"></span>
+          </div>
+
+          <h1 class="couple-name gold-foil-text text-[54px] sm:text-[66px] md:text-[80px] leading-[1.03] py-0.5">
+            Ananya
+          </h1>
+
+          <!-- Vertical Gold Pipe Date Pill -->
+          <div class="mt-4 inline-flex items-center gap-3 px-5 py-1.5 rounded-full border border-[#b48228]/50 bg-[#fbf5ea]/84 backdrop-blur-xs shadow-xs">
+            <span class="font-editorial text-base sm:text-lg font-semibold tracking-[0.2em] text-[#432e10]">11</span>
+            <span class="text-[#b48228] font-light">|</span>
+            <span class="font-editorial text-base sm:text-lg font-semibold tracking-[0.22em] text-[#432e10]">FEB</span>
+            <span class="text-[#b48228] font-light">|</span>
+            <span class="font-editorial text-base sm:text-lg font-semibold tracking-[0.2em] text-[#432e10]">2027</span>
+          </div>
+        </div>
+
+        <!-- Compact, Low-Profile Open Trigger tucked neatly under the date (leaves bottom lotus completely clear) -->
+        <div class="mt-4 flex flex-col items-center">
+          <button
+            id="open-invite-btn"
+            type="button"
+            class="btn-cover-slim music-pulse px-5 py-2.5 rounded-full font-sans-clean text-[11px] sm:text-xs uppercase tracking-[0.18em] font-medium flex items-center gap-2 cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <circle cx="18" cy="16" r="3"></circle>
+            </svg>
+            <span>View Wedding Details</span>
+            <svg class="w-3.5 h-3.5 shrink-0 scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PAGE 2: HOSTS, BLESSINGS & COUPLE DETAILS (./second-page.png)
+         ==================================================================== -->
+    <section id="page-2" class="invite-page" aria-label="Hosts, Blessings and Couple Details">
+      <div id="bg-layer-2" class="page-bg-layer" aria-hidden="true"></div>
+
+      <div class="page-safe-content">
+        <!-- Hosts & Blessings -->
+        <div id="hosts-section" class="reveal-section pb-10">
+          <p class="font-sans-clean text-[11px] uppercase tracking-[0.26em] text-[#9e6b24] font-medium mb-4">
+            With grateful hearts and God's blessings
+          </p>
+
+          <h2 class="font-editorial text-xl sm:text-2xl font-semibold text-[#432e10] tracking-wide leading-snug">
+            Smt. P. Jyothilakshmi
+            <span class="block font-calligraphy text-2xl sm:text-3xl text-[#9e6b24] font-normal my-0.5">&amp;</span>
+            Shri. K.M. Sukumaran
+          </h2>
+
+          <div class="mt-4 space-y-1 font-editorial text-base sm:text-lg text-[#5c3d1e] leading-relaxed">
+            <p>‘Nirmalyam’, Nallur, Feroke, Kozhikode - 673 631</p>
+            <p class="pt-1 font-editorial font-semibold text-base sm:text-lg text-[#5c3d1e]">
+              Ph:
+              <a href="tel:+919847525491" class="underline decoration-[#b48228]/65 hover:text-[#432e10] transition-colors">9847525491</a>
+            </p>
+          </div>
+
+          <div class="mt-7 max-w-md mx-auto">
+            <p class="font-editorial italic text-xl sm:text-2xl text-[#432e10] leading-relaxed">
+              Solicit your esteemed presence with family on the auspicious occasion of the marriage of their son
+            </p>
+          </div>
+        </div>
+
+        <!-- Delicate Rose-Gold Ornamental Hairline Divider -->
+        <div class="section-divider" aria-hidden="true">
+          <span class="hairline-l"></span>
+          <span class="divider-star">✦</span>
+          <span class="hairline-r"></span>
+        </div>
+
+        <!-- Groom & Bride Details -->
+        <div id="couple-section" class="reveal-section pt-10">
+          <!-- Groom -->
+          <div>
+            <h3 class="couple-name gold-foil-text text-6xl sm:text-7xl leading-tight py-1">
+              Kiran
+            </h3>
+            <p class="mt-2 font-editorial text-base sm:text-lg text-[#5c3d1e] leading-relaxed">
+              (Grandson of Smt. Makkancheri Santhakumari Amma &amp; Shri. Poovathingal Velayudhan Nair and Smt. Koyattasseri Mundakkathodi Dakshayani Amma &amp; Late Oliyancheri Ramunni Nair)
+            </p>
+          </div>
+
+          <!-- Connecting "with" Ornament -->
+          <div class="my-7 flex items-center justify-center gap-4">
+            <span class="h-[1px] w-12 bg-[#b48228]/55"></span>
+            <span class="font-editorial italic text-2xl sm:text-3xl text-[#9e6b24]">with</span>
+            <span class="h-[1px] w-12 bg-[#b48228]/55"></span>
+          </div>
+
+          <!-- Bride -->
+          <div>
+            <h3 class="couple-name gold-foil-text text-6xl sm:text-7xl leading-tight py-1">
+              Ananya
+            </h3>
+            <p class="mt-2 font-editorial text-base sm:text-lg text-[#5c3d1e] leading-relaxed">
+              (D/o Shri Ramachandran P V and Smt. Sugatha Ramachandran,<br class="hidden sm:inline" />
+              Oorjjha, Thiruvannur, Kozhikode 673029)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PAGE 3: DATE, MUHURTHAM, VENUE, MAPS, CALENDAR, CLOSING & COUNTDOWN
+         (./third-page.png)
+         ==================================================================== -->
+    <section id="page-3" class="invite-page" aria-label="Date, Venue, Closing and Countdown">
+      <div id="bg-layer-3" class="page-bg-layer" aria-hidden="true"></div>
+
+      <div class="page-safe-content">
+        <!-- Delicate Rose-Gold Ornamental Hairline Divider -->
+        <div class="section-divider mb-8" aria-hidden="true">
+          <span class="hairline-l"></span>
+          <span class="divider-star">✦</span>
+          <span class="hairline-r"></span>
+        </div>
+
+        <!-- Auspicious Date & Venue -->
+        <div id="venue-section" class="reveal-section pb-10">
+          <p class="font-sans-clean text-[11px] uppercase tracking-[0.26em] text-[#9e6b24] font-medium mb-3">
+            Auspicious Date &amp; Venue
+          </p>
+
+          <div class="parchment-glass-card rounded-2xl px-4 sm:px-6 py-7 shadow-xs">
+            <p class="font-editorial text-2xl sm:text-3xl font-semibold text-[#432e10]">
+              Thursday, the 11<sup>th</sup> February 2027
+            </p>
+
+            <div class="my-4 flex items-center justify-center gap-2 text-[#9e6b24]">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span class="font-editorial italic text-xl sm:text-2xl font-semibold text-[#5c3d1e]">
+                Muhurtham: Between 12:15 pm &amp; 12:45 pm
+              </span>
+            </div>
+
+            <div class="h-[1px] w-3/4 mx-auto bg-gradient-to-r from-transparent via-[#b48228]/50 to-transparent my-5"></div>
+
+            <!-- Clickable Venue Card -> Opens Google Maps -->
+            <a
+              id="venue-map-link"
+              href="https://www.google.com/maps/search/?api=1&query=Miami+Convention+Centre+Thalakkulathur+Andikode+Kozhikode"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Miami Convention Center, Thalakkulathur, Andikode in Google Maps"
+              class="group block rounded-xl p-4 sm:p-5 bg-[#fffcf7]/82 border border-[#b48228]/45 shadow-xs hover:shadow-md hover:border-[#9e6b24]/75 transition-all duration-300"
+            >
+              <div class="flex flex-col items-center">
+                <div class="w-11 h-11 rounded-full bg-[#9e6b24]/10 text-[#9e6b24] flex items-center justify-center mb-2.5 group-hover:scale-110 transition-transform">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+
+                <span class="font-sans-clean text-[10px] uppercase tracking-[0.25em] text-[#9e6b24] font-semibold">
+                  Wedding Venue
+                </span>
+
+                <h4 class="mt-1 font-editorial text-2xl sm:text-3xl font-bold text-[#432e10] group-hover:text-[#7a5415] transition-colors">
+                  Miami Convention Center
+                </h4>
+
+                <p class="mt-0.5 font-editorial text-lg sm:text-xl text-[#5c3d1e]">
+                  Thalakkulathur, Andikode, Kozhikode
+                </p>
+
+                <span class="btn-gold mt-4 inline-flex items-center gap-2 px-6 py-2.5 rounded-full font-sans-clean text-xs uppercase tracking-[0.18em] font-medium">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                  </svg>
+                  <span>Open in Google Maps</span>
+                </span>
+              </div>
+            </a>
+
+            <!-- Platform-Aware Calendar Link -->
+            <div class="mt-5">
+              <a
+                id="save-calendar-link"
+                href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20of%20Kiran%20%26%20Ananya&amp;dates=20270211T064500Z%2F20270211T071500Z&amp;details=Muhurtham%20between%2012%3A15%20PM%20and%2012%3A45%20PM%20IST.&amp;location=Miami%20Convention%20Center%2C%20Thalakkulathur%2C%20Andikode%2C%20Kozhikode&amp;ctz=Asia%2FKolkata"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#b48228]/60 bg-[#fbf5ea] hover:bg-[#f2e6d5] text-[#432e10] font-sans-clean text-xs uppercase tracking-[0.16em] font-medium transition-colors cursor-pointer"
+              >
+                <svg class="w-4 h-4 text-[#9e6b24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span id="save-calendar-label">Save to Google Calendar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Delicate Rose-Gold Ornamental Hairline Divider -->
+        <div class="section-divider" aria-hidden="true">
+          <span class="hairline-l"></span>
+          <span class="divider-star">✦</span>
+          <span class="hairline-r"></span>
+        </div>
+
+        <!-- Closing Compliments & Live Countdown -->
+        <footer class="reveal-section pt-10">
+          <p class="font-editorial italic text-lg sm:text-xl text-[#7a5415] mb-2">
+            No functions on the previous day
+          </p>
+          <p class="font-editorial italic text-xl sm:text-2xl text-[#432e10]">
+            With best compliments from:
+          </p>
+          <p class="mt-1 font-editorial text-2xl sm:text-3xl font-semibold text-[#7a5415] tracking-wide">
+            Dear &amp; Near
+          </p>
+
+          <!-- Live Countdown to the Wedding Muhurtham -->
+          <div class="parchment-glass-card mt-6 rounded-2xl px-4 py-5 shadow-xs">
+            <p class="font-sans-clean text-[10px] sm:text-xs uppercase tracking-[0.25em] text-[#9e6b24] font-semibold">
+              Countdown to the Wedding
+            </p>
+            <div id="wedding-countdown" class="mt-3 grid grid-cols-4 gap-2" role="timer" aria-live="off">
+              <div class="rounded-xl bg-white/75 border border-[#b48228]/25 py-2">
+                <span id="count-days" class="block font-editorial text-2xl sm:text-3xl font-semibold text-[#432e10]">--</span>
+                <span class="font-sans-clean text-[9px] uppercase tracking-wider text-[#9e6b24]">Days</span>
+              </div>
+              <div class="rounded-xl bg-white/75 border border-[#b48228]/25 py-2">
+                <span id="count-hours" class="block font-editorial text-2xl sm:text-3xl font-semibold text-[#432e10]">--</span>
+                <span class="font-sans-clean text-[9px] uppercase tracking-wider text-[#9e6b24]">Hours</span>
+              </div>
+              <div class="rounded-xl bg-white/75 border border-[#b48228]/25 py-2">
+                <span id="count-minutes" class="block font-editorial text-2xl sm:text-3xl font-semibold text-[#432e10]">--</span>
+                <span class="font-sans-clean text-[9px] uppercase tracking-wider text-[#9e6b24]">Minutes</span>
+              </div>
+              <div class="rounded-xl bg-white/75 border border-[#b48228]/25 py-2">
+                <span id="count-seconds" class="block font-editorial text-2xl sm:text-3xl font-semibold text-[#432e10]">--</span>
+                <span class="font-sans-clean text-[9px] uppercase tracking-wider text-[#9e6b24]">Seconds</span>
+              </div>
+            </div>
+            <p id="countdown-message" class="mt-3 font-editorial italic text-lg text-[#7a5415]">
+              Until we celebrate together
+            </p>
+          </div>
+
+          <div class="mt-6 flex items-center justify-center gap-2 text-[#9e6b24] font-sans-clean text-[11px] uppercase tracking-[0.25em]">
+            <span>Kiran</span>
+            <span>♥</span>
+            <span>Ananya</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       CORE GUEST INVITATION SCRIPT
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         PAGE_LAYOUT_CONFIG — REPOSITORY PHOTO FILES FOR EACH OF THE 3 PAGES
+         Place these 3 photos in the same folder as index.html (.png, .jpg, or .jpeg).
+         ====================================================================== */
+      const PAGE_LAYOUT_CONFIG = {
+        page1: {
+          pageId: 'page-1',
+          layerId: 'bg-layer-1',
+          candidates: ['./front-page.png', './front-page.jpg', './front-page.jpeg', './front-page.webp']
+        },
+        page2: {
+          pageId: 'page-2',
+          layerId: 'bg-layer-2',
+          candidates: ['./second-page.png', './second-page.jpg', './second-page.jpeg', './second-page.webp']
+        },
+        page3: {
+          pageId: 'page-3',
+          layerId: 'bg-layer-3',
+          candidates: ['./third-page.png', './third-page.jpg', './third-page.jpeg', './third-page.webp']
+        }
+      };
+
+      /* ----------------------------------------------------------------------
+         AUTOMATIC REPO IMAGE LOADER WITH .PNG -> .JPG -> .JPEG -> .WEBP FALLBACK
+         ---------------------------------------------------------------------- */
+      const repoLoadState = { loadedCount: 0, checkedPages: 0 };
+
+      function tryLoadPageCandidates(cfg, index, onDone) {
+        if (index >= cfg.candidates.length) {
+          onDone(false, null, 0, 0);
+          return;
+        }
+        const src = cfg.candidates[index];
+        const img = new Image();
+        img.onload = () => {
+          const layer = document.getElementById(cfg.layerId);
+          const pageEl = document.getElementById(cfg.pageId);
+          if (layer) {
+            layer.style.backgroundImage = `url("${src}")`;
+          }
+          if (pageEl && img.naturalWidth > 0 && img.naturalHeight > 0) {
+            if (cfg.pageId === 'page-1') {
+              pageEl.style.setProperty('--p1-aspect', `${img.naturalWidth} / ${img.naturalHeight}`);
+            }
+          }
+          onDone(true, src, img.naturalWidth, img.naturalHeight);
+        };
+        img.onerror = () => {
+          tryLoadPageCandidates(cfg, index + 1, onDone);
+        };
+        img.src = src;
+      }
+
+      const pageKeys = ['page1', 'page2', 'page3'];
+      pageKeys.forEach((key) => {
+        tryLoadPageCandidates(PAGE_LAYOUT_CONFIG[key], 0, (found) => {
+          if (found) repoLoadState.loadedCount += 1;
+          repoLoadState.checkedPages += 1;
+          if (repoLoadState.checkedPages === pageKeys.length) {
+            window.dispatchEvent(new CustomEvent('repo-layouts-checked', {
+              detail: { loadedCount: repoLoadState.loadedCount }
+            }));
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         1. BACKGROUND MUSIC (music2.mp3)
+         ---------------------------------------------------------------------- */
+      const bgAudioEl = document.getElementById('bg-music');
+      const soundToggleBtn = document.getElementById('sound-toggle');
+      const iconOn = document.getElementById('icon-sound-on');
+      const iconOff = document.getElementById('icon-sound-off');
+      const toastMsg = document.getElementById('toast-msg');
+
+      let isPlaying = false;
+      let playRequestPending = false;
+
+      function showToast(message) {
+        if (!toastMsg) return;
+        toastMsg.textContent = message;
+        toastMsg.classList.remove('opacity-0', 'translate-y-3');
+        toastMsg.classList.add('opacity-100', 'translate-y-0');
+        window.clearTimeout(showToast.timer);
+        showToast.timer = window.setTimeout(() => {
+          toastMsg.classList.add('opacity-0', 'translate-y-3');
+          toastMsg.classList.remove('opacity-100', 'translate-y-0');
+        }, 2800);
+      }
+
+      window.__showInviteToast = showToast;
+
+      function updateSoundUI(playing) {
+        isPlaying = playing;
+        if (playing) {
+          iconOn.classList.remove('hidden');
+          iconOff.classList.add('hidden');
+          soundToggleBtn.classList.add('music-pulse');
+          soundToggleBtn.setAttribute('aria-label', 'Pause background music');
+        } else {
+          iconOn.classList.add('hidden');
+          iconOff.classList.remove('hidden');
+          soundToggleBtn.classList.remove('music-pulse');
+          soundToggleBtn.setAttribute('aria-label', 'Play background music');
+        }
+      }
+
+      async function startRomanticMusic() {
+        if (!bgAudioEl || isPlaying || playRequestPending) return;
+        playRequestPending = true;
+        try {
+          bgAudioEl.volume = 0.65;
+          await bgAudioEl.play();
+          updateSoundUI(true);
+        } catch (error) {
+          updateSoundUI(false);
+        } finally {
+          playRequestPending = false;
+        }
+      }
+
+      let resumeMusicWhenReturning = false;
+
+      function pauseRomanticMusic(rememberForReturn = false) {
+        if (!bgAudioEl) return;
+        if (rememberForReturn && (!bgAudioEl.paused || isPlaying)) {
+          resumeMusicWhenReturning = true;
+        }
+        bgAudioEl.pause();
+        updateSoundUI(false);
+      }
+
+      async function resumeMusicAfterReturn() {
+        if (!bgAudioEl || !resumeMusicWhenReturning) return;
+        resumeMusicWhenReturning = false;
+        try {
+          await bgAudioEl.play();
+          updateSoundUI(true);
+        } catch (error) {
+          updateSoundUI(false);
+        }
+      }
+
+      function toggleRomanticMusic() {
+        if (isPlaying || (bgAudioEl && !bgAudioEl.paused)) {
+          pauseRomanticMusic();
+        } else {
+          startRomanticMusic();
+        }
+      }
+
+      if (bgAudioEl) {
+        bgAudioEl.addEventListener('play', () => updateSoundUI(true));
+        bgAudioEl.addEventListener('pause', () => updateSoundUI(false));
+        bgAudioEl.addEventListener('ended', () => updateSoundUI(false));
+        bgAudioEl.addEventListener('error', () => {
+          updateSoundUI(false);
+          showToast('Cannot load music2.mp3. Check the file name and repository upload.');
+        });
+      }
+
+      soundToggleBtn.addEventListener('click', (event) => {
+        event.stopPropagation();
+        toggleRomanticMusic();
+      });
+
+      const venueMapLink = document.getElementById('venue-map-link');
+      const saveCalendarAction = document.getElementById('save-calendar-link');
+
+      [venueMapLink, saveCalendarAction].forEach((link) => {
+        if (link) {
+          link.addEventListener('click', () => {
+            pauseRomanticMusic(true);
+          });
+        }
+      });
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          pauseRomanticMusic(true);
+        } else {
+          resumeMusicAfterReturn();
+        }
+      });
+
+      /* ----------------------------------------------------------------------
+         2. COVER LOCK UNTIL FIRST TRUSTED CLICK
+         ---------------------------------------------------------------------- */
+      let invitationOpened = false;
+
+      const preventPreTapScroll = (event) => {
+        if (!invitationOpened) event.preventDefault();
+      };
+      const preventPreTapKeys = (event) => {
+        if (!invitationOpened && ['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) {
+          event.preventDefault();
+        }
+      };
+
+      window.addEventListener('wheel', preventPreTapScroll, { passive: false });
+      window.addEventListener('touchmove', preventPreTapScroll, { passive: false });
+      window.addEventListener('keydown', preventPreTapKeys, { passive: false });
+
+      function lockInvitationForPreview() {
+        invitationOpened = false;
+        window.scrollTo({ top: 0, behavior: 'auto' });
+        document.documentElement.classList.add('invitation-locked');
+        document.body.classList.add('invitation-locked');
+        window.addEventListener('wheel', preventPreTapScroll, { passive: false });
+        window.addEventListener('touchmove', preventPreTapScroll, { passive: false });
+        window.addEventListener('keydown', preventPreTapKeys, { passive: false });
+      }
+
+      function unlockInvitation(options = { startMusic: true, requestFS: true, gentleScroll: true }) {
+        if (invitationOpened) return;
+        invitationOpened = true;
+
+        if (options.requestFS) {
+          try {
+            const root = document.documentElement;
+            if (!document.fullscreenElement && root.requestFullscreen) {
+              const fullscreenRequest = root.requestFullscreen({ navigationUI: 'hide' });
+              if (fullscreenRequest && typeof fullscreenRequest.catch === 'function') {
+                fullscreenRequest.catch(() => {});
+              }
+            }
+          } catch (fullscreenError) {
+            // Continue opening if fullscreen is unavailable
+          }
+        }
+
+        if (soundToggleBtn) soundToggleBtn.hidden = false;
+        if (options.startMusic) startRomanticMusic();
+
+        document.documentElement.classList.remove('invitation-locked');
+        document.body.classList.remove('invitation-locked');
+        window.removeEventListener('wheel', preventPreTapScroll);
+        window.removeEventListener('touchmove', preventPreTapScroll);
+        window.removeEventListener('keydown', preventPreTapKeys);
+
+        if (options.gentleScroll) {
+          window.setTimeout(() => {
+            const gentleScroll = Math.min(130, Math.round(window.innerHeight * 0.16));
+            window.scrollTo({ top: gentleScroll, behavior: 'smooth' });
+          }, 80);
+        }
+      }
+
+      window.__toggleScrollLockForPreview = function () {
+        if (invitationOpened) {
+          lockInvitationForPreview();
+          return false;
+        } else {
+          unlockInvitation({ startMusic: false, requestFS: false, gentleScroll: true });
+          return true;
+        }
+      };
+
+      function openInvitationOnFirstClick(event) {
+        if (event.target && event.target.closest && event.target.closest('[data-studio-only="true"]')) {
+          return;
+        }
+        if (invitationOpened) return;
+        const clickedMusicButton = event.target && event.target.closest && event.target.closest('#sound-toggle');
+        unlockInvitation({
+          startMusic: !clickedMusicButton,
+          requestFS: true,
+          gentleScroll: true
+        });
+      }
+
+      document.addEventListener('click', openInvitationOnFirstClick, { capture: true });
+
+      /* ----------------------------------------------------------------------
+         3. SUBTLE FALLING BLUSH-PINK LOTUS PETALS & GOLDEN SPARKLES CANVAS
+         ---------------------------------------------------------------------- */
+      const canvas = document.getElementById('petals-canvas');
+      const ctx = canvas.getContext('2d');
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      const petalColors = [
+        'rgba(246, 194, 200, 0.78)',
+        'rgba(235, 158, 168, 0.72)',
+        'rgba(252, 224, 228, 0.80)',
+        'rgba(224, 134, 146, 0.65)'
+      ];
+
+      class FallingElement {
+        constructor(isSparkle = false) {
+          this.isSparkle = isSparkle;
+          this.reset(true);
+        }
+
+        reset(initial = false) {
+          this.x = Math.random() * width;
+          this.y = initial ? Math.random() * height : -30;
+          this.size = this.isSparkle ? Math.random() * 2.2 + 1.0 : Math.random() * 8 + 6;
+          this.speedY = this.isSparkle ? Math.random() * 0.55 + 0.25 : Math.random() * 1.0 + 0.48;
+          this.speedX = (Math.random() - 0.5) * 0.6;
+          this.swayAmp = Math.random() * 1.0 + 0.35;
+          this.swayFreq = Math.random() * 0.018 + 0.007;
+          this.angle = Math.random() * Math.PI * 2;
+          this.spin = (Math.random() - 0.5) * 0.03;
+          this.phase = Math.random() * Math.PI * 2;
+          this.color = petalColors[Math.floor(Math.random() * petalColors.length)];
+        }
+
+        update() {
+          this.phase += this.swayFreq;
+          this.y += this.speedY;
+          this.x += this.speedX + Math.sin(this.phase) * this.swayAmp;
+          this.angle += this.spin;
+
+          if (this.y > height + 30 || this.x < -40 || this.x > width + 40) {
+            this.reset(false);
+          }
+        }
+
+        draw() {
+          ctx.save();
+          ctx.translate(this.x, this.y);
+
+          if (this.isSparkle) {
+            const alpha = 0.28 + 0.42 * Math.sin(this.phase * 2.5);
+            ctx.fillStyle = `rgba(212, 175, 55, ${alpha})`;
+            ctx.beginPath();
+            ctx.arc(0, 0, this.size, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            ctx.rotate(this.angle);
+            ctx.fillStyle = this.color;
+            ctx.beginPath();
+            ctx.moveTo(0, -this.size);
+            ctx.bezierCurveTo(
+              this.size * 0.85, -this.size * 0.35,
+              this.size * 0.7, this.size * 0.65,
+              0, this.size
+            );
+            ctx.bezierCurveTo(
+              -this.size * 0.7, this.size * 0.65,
+              -this.size * 0.85, -this.size * 0.35,
+              0, -this.size
+            );
+            ctx.fill();
+          }
+
+          ctx.restore();
+        }
+      }
+
+      const petalCount = window.innerWidth < 640 ? 18 : 26;
+      const sparkleCount = window.innerWidth < 640 ? 14 : 22;
+      const particles = [];
+
+      for (let i = 0; i < petalCount; i++) particles.push(new FallingElement(false));
+      for (let i = 0; i < sparkleCount; i++) particles.push(new FallingElement(true));
+
+      function animatePetals() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < particles.length; i++) {
+          particles[i].update();
+          particles[i].draw();
+        }
+        requestAnimationFrame(animatePetals);
+      }
+
+      window.addEventListener('load', () => {
+        animatePetals();
+      });
+
+      /* ----------------------------------------------------------------------
+         4. SMOOTH SCROLL-REVEAL, PLATFORM CALENDAR & LIVE COUNTDOWN
+         ---------------------------------------------------------------------- */
+      const revealEls = document.querySelectorAll('.reveal-section');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+
+      const saveCalendarLink = document.getElementById('save-calendar-link');
+      const saveCalendarLabel = document.getElementById('save-calendar-label');
+      const ua = navigator.userAgent || '';
+      const isAppleMobile = /iPhone|iPad|iPod/i.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+      if (saveCalendarLink && saveCalendarLabel) {
+        if (isAppleMobile) {
+          saveCalendarLink.href = 'webcal://kiran-weds-ananya.github.io/KiranAnanya/wedding-invitation.ics';
+          saveCalendarLink.removeAttribute('target');
+          saveCalendarLink.removeAttribute('rel');
+          saveCalendarLabel.textContent = 'Add to Apple Calendar';
+        } else {
+          saveCalendarLink.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding%20of%20Kiran%20%26%20Ananya&dates=20270211T064500Z%2F20270211T071500Z&details=Muhurtham%20between%2012%3A15%20PM%20and%2012%3A45%20PM%20IST.&location=Miami%20Convention%20Center%2C%20Thalakkulathur%2C%20Andikode%2C%20Kozhikode&ctz=Asia%2FKolkata';
+          saveCalendarLink.target = '_blank';
+          saveCalendarLink.rel = 'noopener noreferrer';
+          saveCalendarLabel.textContent = 'Save to Google Calendar';
+        }
+      }
+
+      const weddingTarget = new Date('2027-02-11T12:15:00+05:30').getTime();
+
+      function updateWeddingCountdown() {
+        const remaining = weddingTarget - Date.now();
+        const message = document.getElementById('countdown-message');
+
+        if (remaining <= 0) {
+          ['count-days', 'count-hours', 'count-minutes', 'count-seconds'].forEach((id) => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = '00';
+          });
+          if (message) message.textContent = 'The wedding celebration has begun!';
+          return;
+        }
+
+        const days = Math.floor(remaining / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((remaining / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((remaining / (1000 * 60)) % 60);
+        const seconds = Math.floor((remaining / 1000) % 60);
+
+        document.getElementById('count-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('count-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('count-minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('count-seconds').textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateWeddingCountdown();
+      setInterval(updateWeddingCountdown, 1000);
+    })();
+  </script>
+
+  <!-- ========================================================================
+       3-PAGE LAYOUT STUDIO SCRIPT (AUTOMATICALLY STRIPPED ON EXPORT)
+       ======================================================================== -->
+  <script data-studio-only="true">
+    (function () {
+      'use strict';
+
+      const studioToolbar = document.getElementById('studio-toolbar');
+      const forceStudio = new URLSearchParams(window.location.search).get('studio') === '1';
+
+      // Auto-hide Studio toolbar for real guests if repo images exist and ?studio=1 is not set
+      window.addEventListener('repo-layouts-checked', (e) => {
+        if (e.detail && e.detail.loadedCount > 0 && !forceStudio && studioToolbar) {
+          studioToolbar.classList.add('hidden');
+        }
+      });
+
+      const openLayoutsBtn = document.getElementById('open-layouts-modal-btn');
+      const layoutsModal = document.getElementById('layouts-modal');
+      const closeLayoutsBtn = document.getElementById('close-layouts-modal-btn');
+      const doneLayoutsBtn = document.getElementById('done-layouts-btn');
+      const toggleScrollBtn = document.getElementById('toggle-scroll-lock-btn');
+
+      const openCodeBtn = document.getElementById('open-code-modal-btn');
+      const codeModal = document.getElementById('code-modal');
+      const closeCodeBtn = document.getElementById('close-code-modal-btn');
+      const copyCodeBtn = document.getElementById('copy-code-btn');
+      const downloadGithubBtn = document.getElementById('download-github-btn');
+      const downloadStandaloneBtn = document.getElementById('download-standalone-btn');
+      const codeViewerPre = document.getElementById('code-viewer-pre');
+
+      const pageState = {
+        1: { blobUrl: null, dataUrl: null, fit: 'full-width', padX: '16%', padTop: '7%', padBottom: '22%' },
+        2: { blobUrl: null, dataUrl: null, fit: 'tile', padX: '18%' },
+        3: { blobUrl: null, dataUrl: null, fit: 'tile', padX: '18%' }
+      };
+
+      const notify = (msg) => {
+        if (typeof window.__showInviteToast === 'function') window.__showInviteToast(msg);
+      };
+
+      function closeLayoutsModal() {
+        if (!layoutsModal) return;
+        layoutsModal.classList.add('hidden');
+        layoutsModal.classList.remove('flex');
+      }
+
+      function setPageBadge(num, previewUrl) {
+        const badge = document.getElementById(`status-p${num}`);
+        const clearBtn = document.getElementById(`clear-p${num}`);
+        const thumb = document.getElementById(`thumb-p${num}`);
+        if (!badge || !clearBtn || !thumb) return;
+
+        if (previewUrl) {
+          badge.textContent = 'Loaded ✓';
+          badge.className = 'font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-medium';
+          clearBtn.classList.remove('hidden');
+          thumb.src = previewUrl;
+          thumb.classList.remove('hidden');
+        } else {
+          badge.textContent = 'Not loaded';
+          badge.className = 'font-sans-clean text-[10px] px-2 py-0.5 rounded-full bg-[#e8dccb] text-[#7a5415]';
+          clearBtn.classList.add('hidden');
+          thumb.src = '';
+          thumb.classList.add('hidden');
+        }
+      }
+
+      function applyPageFit(num, mode) {
+        pageState[num].fit = mode;
+        const root = document.documentElement;
+        if (mode === 'cover') {
+          root.style.setProperty(`--p${num}-bg-size`, 'cover');
+          root.style.setProperty(`--p${num}-bg-pos`, 'center center');
+          root.style.setProperty(`--p${num}-bg-repeat`, 'no-repeat');
+        } else if (mode === 'exact') {
+          root.style.setProperty(`--p${num}-bg-size`, '100% 100%');
+          root.style.setProperty(`--p${num}-bg-pos`, 'center top');
+          root.style.setProperty(`--p${num}-bg-repeat`, 'no-repeat');
+        } else if (mode === 'tile') {
+          root.style.setProperty(`--p${num}-bg-size`, '100% auto');
+          root.style.setProperty(`--p${num}-bg-pos`, 'center top');
+          root.style.setProperty(`--p${num}-bg-repeat`, 'repeat-y');
+        } else {
+          root.style.setProperty(`--p${num}-bg-size`, '100% auto');
+          root.style.setProperty(`--p${num}-bg-pos`, 'center top');
+          root.style.setProperty(`--p${num}-bg-repeat`, 'no-repeat');
+        }
+
+        document.querySelectorAll(`.fit-btn-p${num}`).forEach((btn) => {
+          const isActive = btn.getAttribute('data-fit-mode') === mode;
+          btn.className = isActive
+            ? `fit-btn-p${num} py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#432e10] text-[#fbf5ea] cursor-pointer`
+            : `fit-btn-p${num} py-1 px-2.5 rounded-lg font-sans-clean text-[10px] font-medium bg-[#e8dccb] text-[#432e10] cursor-pointer`;
+        });
+      }
+
+      function handlePageFileUpload(num, file) {
+        if (!file) return;
+        const layer = document.getElementById(`bg-layer-${num}`);
+        const pageEl = document.getElementById(`page-${num}`);
+        if (!layer) return;
+
+        let objectUrl = null;
+        try {
+          objectUrl = URL.createObjectURL(file);
+        } catch (err) {
+          objectUrl = null;
+        }
+
+        const commitPreview = (url) => {
+          const img = new Image();
+          img.onload = () => {
+            if (pageState[num].blobUrl && pageState[num].blobUrl !== url) {
+              try { URL.revokeObjectURL(pageState[num].blobUrl); } catch (e) {}
+            }
+            pageState[num].blobUrl = url.startsWith('blob:') ? url : null;
+            layer.style.backgroundImage = `url("${url}")`;
+            if (pageEl && img.naturalWidth > 0 && img.naturalHeight > 0 && num === 1) {
+              pageEl.style.setProperty('--p1-aspect', `${img.naturalWidth} / ${img.naturalHeight}`);
+            }
+            setPageBadge(num, url);
+            notify(`Page ${num} layout applied!`);
+          };
+          img.onerror = () => {
+            notify('Could not read that image. Please try a PNG, JPG, or WebP file.');
+          };
+          img.src = url;
+        };
+
+        if (objectUrl) commitPreview(objectUrl);
+
+        // Prepare Data URL in background for optional standalone single-file HTML export
+        try {
+          const reader = new FileReader();
+          reader.onload = (e) => {
+            const dataUrl = e.target && e.target.result;
+            if (!dataUrl) return;
+            pageState[num].dataUrl = dataUrl;
+            if (!objectUrl) commitPreview(dataUrl);
+          };
+          reader.readAsDataURL(file);
+        } catch (err) {
+          if (!objectUrl) notify('Unable to load image in this browser.');
+        }
+      }
+
+      [1, 2, 3].forEach((num) => {
+        const inputEl = document.getElementById(`input-p${num}`);
+        const clearBtn = document.getElementById(`clear-p${num}`);
+        const sliderEl = document.getElementById(`margin-slider-p${num}`);
+        const valEl = document.getElementById(`margin-val-p${num}`);
+
+        if (inputEl) {
+          inputEl.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files[0]) {
+              handlePageFileUpload(num, e.target.files[0]);
+            }
+          });
+        }
+
+        if (clearBtn) {
+          clearBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (pageState[num].blobUrl) {
+              try { URL.revokeObjectURL(pageState[num].blobUrl); } catch (err) {}
+            }
+            pageState[num].blobUrl = null;
+            pageState[num].dataUrl = null;
+            if (inputEl) inputEl.value = '';
+            const layer = document.getElementById(`bg-layer-${num}`);
+            if (layer) layer.style.backgroundImage = '';
+            setPageBadge(num, null);
+            notify(`Page ${num} layout cleared.`);
+          });
+        }
+
+        if (sliderEl && valEl) {
+          sliderEl.addEventListener('input', (e) => {
+            const val = e.target.value + '%';
+            pageState[num].padX = val;
+            valEl.textContent = val;
+            document.documentElement.style.setProperty(`--p${num}-pad-x`, val);
+          });
+        }
+
+        document.querySelectorAll(`.fit-btn-p${num}`).forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            applyPageFit(num, btn.getAttribute('data-fit-mode'));
+          });
+        });
+      });
+
+      const liftSliderP1 = document.getElementById('lift-slider-p1');
+      const liftValP1 = document.getElementById('lift-val-p1');
+      if (liftSliderP1 && liftValP1) {
+        liftSliderP1.addEventListener('input', (e) => {
+          const val = e.target.value + '%';
+          pageState[1].padTop = val;
+          liftValP1.textContent = val;
+          document.documentElement.style.setProperty('--p1-pad-top', val);
+        });
+      }
+
+      const bottomSliderP1 = document.getElementById('bottom-slider-p1');
+      const bottomValP1 = document.getElementById('bottom-val-p1');
+      if (bottomSliderP1 && bottomValP1) {
+        bottomSliderP1.addEventListener('input', (e) => {
+          const val = e.target.value + '%';
+          pageState[1].padBottom = val;
+          bottomValP1.textContent = val;
+          document.documentElement.style.setProperty('--p1-pad-bottom', val);
+        });
+      }
+
+      document.querySelectorAll('.jump-page-btn').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const targetId = btn.getAttribute('data-jump-page');
+          closeLayoutsModal();
+          if (document.body.classList.contains('invitation-locked') && typeof window.__toggleScrollLockForPreview === 'function') {
+            const unlocked = window.__toggleScrollLockForPreview();
+            if (toggleScrollBtn) toggleScrollBtn.textContent = unlocked ? 'Lock Scroll' : 'Unlock Scroll';
+          }
+          window.setTimeout(() => {
+            const target = document.getElementById(targetId);
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 90);
+        });
+      });
+
+      if (toggleScrollBtn) {
+        toggleScrollBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (typeof window.__toggleScrollLockForPreview === 'function') {
+            const unlocked = window.__toggleScrollLockForPreview();
+            toggleScrollBtn.textContent = unlocked ? 'Lock Scroll' : 'Unlock Scroll';
+            notify(unlocked ? 'Scroll unlocked for preview' : 'Cover scroll locked');
+          }
+        });
+      }
+
+      if (openLayoutsBtn && layoutsModal) {
+        openLayoutsBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          layoutsModal.classList.remove('hidden');
+          layoutsModal.classList.add('flex');
+        });
+      }
+      if (closeLayoutsBtn) {
+        closeLayoutsBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          closeLayoutsModal();
+        });
+      }
+      if (doneLayoutsBtn) {
+        doneLayoutsBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          closeLayoutsModal();
+        });
+      }
+      if (layoutsModal) {
+        layoutsModal.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (e.target === layoutsModal) closeLayoutsModal();
+        });
+      }
+
+      function getCssForFit(mode) {
+        if (mode === 'cover') return { size: 'cover', pos: 'center center', repeat: 'no-repeat' };
+        if (mode === 'exact') return { size: '100% 100%', pos: 'center top', repeat: 'no-repeat' };
+        if (mode === 'tile') return { size: '100% auto', pos: 'center top', repeat: 'repeat-y' };
+        return { size: '100% auto', pos: 'center top', repeat: 'no-repeat' };
+      }
+
+      function buildGuestReadyHTML(embedImages) {
+        const clone = document.documentElement.cloneNode(true);
+        clone.classList.add('invitation-locked');
+        clone.removeAttribute('style');
+
+        const bodyClone = clone.querySelector('body');
+        if (bodyClone) bodyClone.classList.add('invitation-locked');
+
+        const soundBtnClone = clone.querySelector('#sound-toggle');
+        if (soundBtnClone) soundBtnClone.hidden = true;
+
+        // Clean temporary preview inline styles on page containers & bg layers
+        [1, 2, 3].forEach((num) => {
+          const p = clone.querySelector(`#page-${num}`);
+          if (p) p.removeAttribute('style');
+          const bg = clone.querySelector(`#bg-layer-${num}`);
+          if (bg) bg.removeAttribute('style');
+        });
+
+        // Strip all studio-only toolbar, modals, and studio scripts
+        clone.querySelectorAll('[data-studio-only="true"]').forEach((el) => el.remove());
+
+        let htmlStr = '<!DOCTYPE html>\n' + clone.outerHTML;
+
+        // Bake user's chosen safe margins, front lift, bottom space, and fit modes cleanly into CSS
+        const f1 = getCssForFit(pageState[1].fit);
+        const f2 = getCssForFit(pageState[2].fit);
+        const f3 = getCssForFit(pageState[3].fit);
+
+        htmlStr = htmlStr
+          .replace('--p1-pad-x: 16%;', `--p1-pad-x: ${pageState[1].padX};`)
+          .replace('--p1-pad-top: 7%;', `--p1-pad-top: ${pageState[1].padTop};`)
+          .replace('--p1-pad-bottom: 22%;', `--p1-pad-bottom: ${pageState[1].padBottom};`)
+          .replace('--p2-pad-x: 18%;', `--p2-pad-x: ${pageState[2].padX};`)
+          .replace('--p3-pad-x: 18%;', `--p3-pad-x: ${pageState[3].padX};`)
+          .replace('--p1-bg-size: 100% auto;', `--p1-bg-size: ${f1.size};`)
+          .replace('--p1-bg-pos: center top;', `--p1-bg-pos: ${f1.pos};`)
+          .replace('--p1-bg-repeat: no-repeat;', `--p1-bg-repeat: ${f1.repeat};`)
+          .replace('--p2-bg-size: 100% auto;', `--p2-bg-size: ${f2.size};`)
+          .replace('--p2-bg-pos: center top;', `--p2-bg-pos: ${f2.pos};`)
+          .replace('--p2-bg-repeat: repeat-y;', `--p2-bg-repeat: ${f2.repeat};`)
+          .replace('--p3-bg-size: 100% auto;', `--p3-bg-size: ${f3.size};`)
+          .replace('--p3-bg-pos: center top;', `--p3-bg-pos: ${f3.pos};`)
+          .replace('--p3-bg-repeat: repeat-y;', `--p3-bg-repeat: ${f3.repeat};`);
+
+        if (embedImages) {
+          if (pageState[1].dataUrl) {
+            htmlStr = htmlStr.replace("url('./front-page.png')", `url("${pageState[1].dataUrl}")`);
+          }
+          if (pageState[2].dataUrl) {
+            htmlStr = htmlStr.replace("url('./second-page.png')", `url("${pageState[2].dataUrl}")`);
+          }
+          if (pageState[3].dataUrl) {
+            htmlStr = htmlStr.replace("url('./third-page.png')", `url("${pageState[3].dataUrl}")`);
+          }
+        }
+        return htmlStr;
+      }
+
+      function triggerDownload(content, filename) {
+        const blob = new Blob([content], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      if (openCodeBtn && codeModal) {
+        openCodeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          codeViewerPre.textContent = buildGuestReadyHTML(false);
+          codeModal.classList.remove('hidden');
+          codeModal.classList.add('flex');
+        });
+      }
+
+      if (closeCodeBtn && codeModal) {
+        closeCodeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          codeModal.classList.add('hidden');
+          codeModal.classList.remove('flex');
+        });
+        codeModal.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (e.target === codeModal) {
+            codeModal.classList.add('hidden');
+            codeModal.classList.remove('flex');
+          }
+        });
+      }
+
+      if (copyCodeBtn) {
+        copyCodeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const textarea = document.createElement('textarea');
+          textarea.value = buildGuestReadyHTML(false);
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          try {
+            document.execCommand('copy');
+            notify('Clean index.html copied to clipboard!');
+          } catch (err) {
+            notify('Please select and copy the code manually.');
+          }
+          document.body.removeChild(textarea);
+        });
+      }
+
+      if (downloadGithubBtn) {
+        downloadGithubBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          triggerDownload(buildGuestReadyHTML(false), 'index.html');
+          notify('Downloading clean index.html...');
+        });
+      }
+
+      if (downloadStandaloneBtn) {
+        downloadStandaloneBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (!pageState[1].dataUrl && !pageState[2].dataUrl && !pageState[3].dataUrl) {
+            notify('Tip: Load your 3 page photos first to embed them inside the file.');
+          }
+          triggerDownload(buildGuestReadyHTML(true), 'kiran-ananya-3page-preview.html');
+          notify('Downloading single-file preview HTML...');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

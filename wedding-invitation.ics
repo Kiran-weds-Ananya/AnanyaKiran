@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ananya and Kiran//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ananya-kiran-wedding-20270211@kiran-weds-ananya.github.io
+DTSTAMP:20261217T160000Z
+DTSTART:20270211T064500Z
+DTEND:20270211T071500Z
+SUMMARY:Wedding of Ananya and Kiran
+DESCRIPTION:Muhurtham between 12:15 PM and 12:45 PM IST.
+LOCATION:Miami Convention Center, Thalakkulathur, Andikode, Kozhikode, Kerala, India
+END:VEVENT
+END:VCALENDAR
