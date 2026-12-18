@@ -550,7 +550,7 @@
        3-PAGE LAYOUT STUDIO (PREVIEW HELPER + CLEAN CODE EXPORTER)
        Auto-hides for real guests when repo images exist, and is 100% stripped on export
        ======================================================================== -->
-  <div id="studio-toolbar" data-studio-only="true" class="fixed bottom-4 right-4 z-[60] flex items-center gap-1 p-1 rounded-full bg-[#432e10]/92 border border-[#c89a6a]/55 shadow-xl backdrop-blur-md">
+  <div id="studio-toolbar" data-studio-only="true" style="display:none" class="fixed bottom-4 right-4 z-[60] flex items-center gap-1 p-1 rounded-full bg-[#432e10]/92 border border-[#c89a6a]/55 shadow-xl backdrop-blur-md">
     <button
       id="open-layouts-modal-btn"
       type="button"
@@ -1507,12 +1507,11 @@
       const studioToolbar = document.getElementById('studio-toolbar');
       const forceStudio = new URLSearchParams(window.location.search).get('studio') === '1';
 
-      // Auto-hide Studio toolbar for real guests if repo images exist and ?studio=1 is not set
-      window.addEventListener('repo-layouts-checked', (e) => {
-        if (e.detail && e.detail.loadedCount > 0 && !forceStudio && studioToolbar) {
-          studioToolbar.classList.add('hidden');
-        }
-      });
+      // Keep developer controls hidden from the first paint for every guest.
+      // Show them only when the owner explicitly opens the page with ?studio=1.
+      if (studioToolbar) {
+        studioToolbar.style.display = forceStudio ? 'flex' : 'none';
+      }
 
       const openLayoutsBtn = document.getElementById('open-layouts-modal-btn');
       const layoutsModal = document.getElementById('layouts-modal');
