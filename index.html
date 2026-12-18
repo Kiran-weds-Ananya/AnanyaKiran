@@ -20,7 +20,7 @@
   <!-- Google Fonts for Luxury Editorial & Calligraphy Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ballet&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ballet&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -85,6 +85,28 @@
       overflow-x: hidden;
     }
 
+    /* Prevent the canvas default 300×150 inline size from flashing as a bar
+       before utility CSS or JavaScript finishes loading. */
+    #leaves-canvas {
+      position: fixed;
+      inset: 0;
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    /* Keep the cover dimensions stable while images and web fonts load. */
+    #page-1 {
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+    #page-1 .page-bg-layer {
+      background-color: var(--parchment-cream);
+    }
+
     /* Typography Helpers */
     .font-calligraphy {
       font-family: 'Great Vibes', 'Alex Brush', cursive;
@@ -117,7 +139,7 @@
 
     /* Clear, flowing calligraphy with a fully formed capital A for both names. */
     .couple-name {
-      font-family: 'Ballet', 'Alex Brush', cursive;
+      font-family: 'Alex Brush', 'Great Vibes', cursive;
       font-style: normal;
       font-weight: 400;
       letter-spacing: 0;
@@ -1330,8 +1352,8 @@
          ---------------------------------------------------------------------- */
       const canvas = document.getElementById('leaves-canvas');
       const ctx = canvas.getContext('2d');
-      let width = (canvas.width = window.innerWidth);
-      let height = (canvas.height = window.innerHeight);
+      let width = (canvas.width = Math.max(1, window.innerWidth));
+      let height = (canvas.height = Math.max(1, window.innerHeight));
 
       window.addEventListener('resize', () => {
         width = canvas.width = window.innerWidth;
@@ -1394,7 +1416,11 @@
         leaves.forEach((leaf) => { leaf.update(); leaf.draw(); });
         requestAnimationFrame(animateLeaves);
       }
-      window.addEventListener('load', animateLeaves);
+      if (document.readyState === 'complete' || document.readyState === 'interactive') {
+        requestAnimationFrame(animateLeaves);
+      } else {
+        document.addEventListener('DOMContentLoaded', () => requestAnimationFrame(animateLeaves), { once: true });
+      }
 
       /* ----------------------------------------------------------------------
          4. NORMAL SCROLL-REVEAL, PLATFORM CALENDAR & LIVE COUNTDOWN
