@@ -22,9 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ballet&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
+<!-- Local Tailwind CSS -->
+<link rel="stylesheet" href="./assets/tailwind.min.css?v=1">
   <style>
     /* ==========================================================================
        3-PAGE REALISTIC LOTUS LAYOUT THEME — WARM CREAM PARCHMENT & GOLD FOIL
@@ -1452,7 +1451,7 @@
 
       if (saveCalendarLink && saveCalendarLabel) {
         if (isAppleMobile) {
-          saveCalendarLink.href = 'webcal://kiran-weds-ananya.github.io/KiranAnanya/wedding-invitation.ics';
+          saveCalendarLink.href = 'webcal://kiran-weds-ananya.github.io/AnanyaKiran/wedding-invitation.ics';
           saveCalendarLink.removeAttribute('download');
           saveCalendarLink.removeAttribute('target');
           saveCalendarLink.removeAttribute('rel');
